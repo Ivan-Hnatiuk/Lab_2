@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+h1 {
+    color: #f0f0f0;
+}
+
+#stats {
+    margin-bottom: 16px;
+}
+
+#stats p {
+    margin: 4px 0;
+    color: #b0b0b0;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(100, 10px);
+    gap: 1px;
+}
+
+.cell {
+    width: 10px;
+    height: 10px;
+    border: 1px solid #333;
+    background-color: #2a2a2a;
+    padding: 0;
+    cursor: pointer;
+}
+
+.cell.active {
+    background-color: #22c55e;
+    border-color: #16a34a;
+}
